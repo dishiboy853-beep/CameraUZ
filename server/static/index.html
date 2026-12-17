@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CameraUZ — AI Camera</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><div class="brand-icon">◉</div><div><b>CameraUZ</b><small>REMOTE AI CAMERA</small></div></div>
+      <div class="status"><span id="statusDot"></span><span id="statusText">Server bilan bog'lanmoqda...</span></div>
+    </header>
+    <section class="hero">
+      <div><p class="eyebrow">LIVE MONITORING</p><h1>Aqlli kuzatuv paneli</h1><p class="muted">Telefon kamerasini ulang va AI tahlilini real vaqtda kuzating.</p></div>
+      <div class="room"><small>ROOM ID</small><strong id="roomId">------</strong><button id="copyRoom" class="copy">Nusxalash</button></div>
+    </section>
+    <section class="content">
+      <div class="video-card">
+        <div class="video-head"><div><b>Jonli video</b><span id="videoState">Manba kutilmoqda</span></div><span class="live"><i></i> LIVE</span></div>
+        <div class="screen"><img id="video" alt="Jonli AI video"><div id="placeholder"><div class="pulse">◉</div><b>Video oqimi kutilmoqda</b><span>Android ilovasiga Room ID kiriting va Connect bosing.</span></div></div>
+        <div class="video-foot"><span>AI: <b>YOLOv8 · Person detection</b></span><span id="resolution">—</span></div>
+      </div>
+      <aside class="controls">
+        <h2>Boshqaruv</h2>
+        <div class="control-row"><div><b>Kamera</b><small>Old / orqa kamerani almashtirish</small></div><button id="switchCamera" class="control">⇄</button></div>
+        <div class="control-row"><div><b>Fonar</b><small>Telefon LED chirog'i</small></div><button id="torch" class="control">⚡</button></div>
+        <div class="control-row"><div><b>Night Vision</b><small>Yorqinlik va kontrastni oshirish</small></div><label class="switch"><input id="nightVision" type="checkbox"><span></span></label></div>
+        <div class="quality"><b>Video sifati</b><div><button class="quality-btn active" data-quality="hd">HD</button><button class="quality-btn" data-quality="fhd">Full HD</button></div><small>Sozlama brauzer kamera manbasiga qo'llanadi.</small></div>
+        <div class="connect-box"><b>Ulanish holati</b><p id="connectionText">Telefon ulanmagan</p><span id="connectionHint">Android ilovasidan shu Room ID bilan ulang.</span></div>
+      </aside>
+    </section>
+    <footer>CameraUZ · Ruxsat bilan foydalaning · Lokal tarmoq rejimi</footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
